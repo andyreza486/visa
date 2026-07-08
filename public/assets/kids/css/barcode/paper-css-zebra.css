@@ -1,0 +1,52 @@
+
+/** Padding area **/
+.sheet.padding-2mm { padding: 3mm 2mm }
+
+.row {
+    margin-right: 0px;
+    margin-left: 0px;
+}
+
+.col {
+    text-align: center;
+}
+
+.col .barcode {
+    width: 260px;
+    height: 20px;
+    margin-left: -42px;
+}
+
+.container-fixed .col {
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+h6 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+@media screen {
+    body.zebra5025 .sheet {
+        width: 50mm;
+        height: 24.6mm;
+    }
+
+    section:first-of-type {
+        margin-top: 18mm
+    }
+}
+
+/** Fix for Chrome issue #273306 **/
+@media print {
+    body.zebra5025 .sheet {
+        width: 50mm;
+        height: 24.6mm;
+    }
+    .col .barcode {
+        width: 260px;
+        height: 20px;
+        margin-left: 0px;
+    }
+}
